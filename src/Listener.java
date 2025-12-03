@@ -3,9 +3,6 @@ import java.io.*;
 
 
 public class Listener  {
-    private static boolean running = true;
-    public static Map<Character, Integer> pressed = new HashMap<>();
-
     Listener() throws Exception {
         enableRaw();
         try {
@@ -14,9 +11,7 @@ public class Listener  {
                     int c = System.in.read();
                     if (c == -1) break;
                     char ch = (char) c;
-                    pressed.put(ch, pressed.getOrDefault(ch, 0) + 1);
-                    Main.clearScreen();
-                    System.out.println("Pressed " + ch + " " + pressed.get(ch) + " times");
+                    Util.clearScreen();
                     if (ch == 'q') break;
                 }
             }

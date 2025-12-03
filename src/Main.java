@@ -1,4 +1,4 @@
-// import java.util.*;
+// Author: Clayton Wieberg
 
 public class Main {
     public void main(String[] args) {
@@ -8,12 +8,7 @@ public class Main {
             game.run();
             
         } catch (Exception e) {
-            System.out.println(e);
+            e.printStackTrace();
         }
-    }
-
-    public static void clearScreen() {
-        System.out.print("\033[H\033[2J"); 
-        System.out.flush();
     }
 }
